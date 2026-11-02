@@ -159,5 +159,8 @@ _A sinner who wants to avoid being shunned better atone before others take the m
 
 - You always know if someone tells you a lie.
 - When you pray for a person whose secret shame you know, you have +1 on your roll. When {% include tooltip.html term="tip_carousing" %}, you learn a shameful secret about a local person of your choice. 
-- During a rest, you can transfer one of your allies’ {% include tooltip.html term="tip_trauma" %} to your {% include tooltip.html term="tip_psyche" %}.
+- During a rest, you can transfer one of your allies’ {% include tooltip.html term="tip_trauma" %} to your {% include tooltip.html term="tip_psyche" %}. It counts as a secret for the sake of your abilities.
 </details>
+
+### Heretical Sacraments (-1 Standing)
+

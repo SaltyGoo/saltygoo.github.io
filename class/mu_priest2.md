@@ -24,7 +24,7 @@ The *Holy Book*, and one of the following additional {% include tooltip.html ter
 
 ## Class Progression
 
-<img align="right" width=250px  style="border:3px solid black" src="/images/Class_Priest_SaltyGoo.png">
+<img align="right" width=250px  style="border:3px solid black" style="margin: 20px;" src="/images/Class_Priest_SaltyGoo.png">
 **A:** Prayer, The Church, +1 Sacrament<br>
 **B:** +1 Sacrament<br>
 **C:** +1 Sacrament<br>
@@ -40,7 +40,7 @@ You are {% include tooltip.html term="tip_status_frightened" %} by the divine, a
 
 <details markdown="1">
 <summary>2. <ins>Unworthy cause!</ins></summary>
-You are {% include tooltip.html term="tip_status_frightened" %} by your beneficiary.
+You are {% include tooltip.html term="tip_status_frightened" %} by your target.
 </details>
 
 <details markdown="1">
@@ -50,7 +50,7 @@ You are {% include tooltip.html term="tip_status_frightened" %} by your benefici
 
 <details markdown="1">
 <summary>4. <ins>A blessed word</ins></summary>
-You can roll a D6 whenever your beneficiary rolls a D20 and add or subtract the result.
+You can roll a D6 whenever your target rolls a D20 and add or subtract the result.
 </details>
 
 <details markdown="1">

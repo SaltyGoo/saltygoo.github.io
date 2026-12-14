@@ -23,8 +23,8 @@ The *Holy Book*, and one of the following additional {% include tooltip.html ter
 ---
 
 ## Class Progression
+<img align="right" width=250px  style="border:2px solid black; margin: 20px;" src="/images/Class_Priest_SaltyGoo.png">
 
-<img align="right" width=250px  style="border:3px solid black; margin: 20px;" src="/images/Class_Priest_SaltyGoo.png">
 **A:** Prayer, The Church, +1 Sacrament<br>
 **B:** +1 Sacrament<br>
 **C:** +1 Sacrament<br>
@@ -35,7 +35,7 @@ On your turn, you can evoke the name of a saint to bless or curse one specific t
 
 <details markdown="1">
 <summary>1. <ins>Do not evoke the saint in vain!</ins></summary>
-You are {% include tooltip.html term="tip_status_frightened" %} by the divine, and cannot pray again until you rest.
+You are {% include tooltip.html term="tip_status_frightened" %} by the Authority, and cannot pray again until you rest.
 </details>
 
 <details markdown="1">

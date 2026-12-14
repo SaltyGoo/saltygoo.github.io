@@ -22,7 +22,6 @@ The *Holy Book*, and one of the following additional {% include tooltip.html ter
 
 ---
 
-<img align="right" width=250px  style="border:3px solid black" src="/images/Class_Priest_SaltyGoo.png">
 
 ## Class Progression
 
@@ -32,6 +31,7 @@ The *Holy Book*, and one of the following additional {% include tooltip.html ter
 **D:** +1 Sacrament<br>
 
 ## Prayer
+<img align="right" width=250px  style="border:3px solid black" src="/images/Class_Priest_SaltyGoo.png">
 On your turn, you can evoke the name of a saint to bless or curse one specific beneficiary until your next turn. When you do, roll a D6. If you have a _Discipline Whip_, you may whip yourself once per turn to reroll the result.
 
 <details markdown="1">

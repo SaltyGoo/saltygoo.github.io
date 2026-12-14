@@ -4,13 +4,13 @@ title: Priest of the Orthodoxy
 permalink: /class/magic-user/priest
 ---
 
-_You have been ordained a priest of the Church. The Church is universal across the Empire, united in its worship of the Authority. While bishops and cardinals bicker over political and theological issues, local parishes celebrate thousands of different saints, martyrs and traditions._
+_You have been ordained a priest of the Imperial Orthodoxy. Although united in their worship of the Authority, bishops and cardinals bicker over political and theological issues, and local parishes celebrate thousands of different dubious saints, martyrs and traditions._
 
 ##### Last updated October 2026. Art by me.
 
 <ins>Starting Equipment</ins><br>
 A *Holy Book* (use as mace), *Monk Habits* (required to use your abilities), as well as your choice of two of the following:
-- _Barrel of Wine_ that you can strangely carry (cumbersome, refilled when {% include tooltip.html term="tip_carousing" %})
+- _Barrel of Wine_ (cumbersome, refilled when {% include tooltip.html term="tip_carousing" %})
 - _Bestiary_ on evil spirits and how to banish them
 - _Crossbow_ and six {% include tooltip.html term="tip_silverweapon" %} _Bolts_ (refilled when Carousing)
 - *[Discipline Whip](https://en.wikipedia.org/wiki/Discipline_(instrument_of_penance))* (1D4 nonlethal damage)
@@ -30,7 +30,7 @@ The *Holy Book*, and one of the following additional {% include tooltip.html ter
 **D:** +1 Sacrament, +1 Story Beat<br>
 
 ## The Church
-The Church is a powerful sprawling institution with rigid canon laws, and your reputation within it is represented by a _Standing Score_. Depending on how orthodox your _Sacraments_ are, your standing within the institution will rise or fall. Each time you choose one, roll a D4 on the **Story Beats** table, adding your score to the result. At the referee's discretion, certain game events can also affect your standing.
+The Church is a powerful sprawling institution with rigid canon laws. Your reputation within it is represented by a _Standing Score_, which starts at 0.  Each time you choose a Sacrament, roll a D4 on the **Story Beats** table, adding your score to the result. At the referee's discretion, certain game events can also affect your standing.
 
 **Story Beats**<br>
 <img align="right" width=250px  style="border:3px solid black" src="/images/Class_Priest_SaltyGoo.png">
@@ -148,7 +148,7 @@ You are granted a wish! This character is retired and becomes a saint.
 </details>
 
 ## Sacraments
-When you choose a Sacrament, you become imparted by divine grace. Each sacrament is different and represents one facet of your faith.
+When you choose a _Sacrament_, you become imparted by divine grace. Each one is different and represents one facet of your faith. Depending on how orthodox your choice, your _Standing_ within the institution will rise or fall.
 
 ### Orthodox Sacraments (+1 Standing)
 

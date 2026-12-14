@@ -23,6 +23,7 @@ The *Holy Book*, and one of the following additional {% include tooltip.html ter
 ---
 
 <img align="right" width=250px  style="border:2px solid black; margin: 20px;" src="/images/Class_Priest_SaltyGoo.png">
+
 ## Class Progression
 
 **A:** Prayer, The Church, +1 Sacrament<br>

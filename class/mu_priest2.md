@@ -24,16 +24,70 @@ The *Holy Book*, and one of the following additional {% include tooltip.html ter
 
 ## Class Progression
 
-**A:** The Church, Prayer, +1 Sacrament<br>
-**B:** +1 Sacrament, +1 Story Beat<br>
-**C:** +1 Sacrament, +1 Story Beat<br>
-**D:** +1 Sacrament, +1 Story Beat<br>
+**A:** Prayer, The Church, +1 Sacrament<br>
+**B:** +1 Sacrament<br>
+**C:** +1 Sacrament<br>
+**D:** +1 Sacrament<br>
+
+## Prayer
+On your turn, you can evoke the name of a saint to bless or curse one specific beneficiary until your next turn. When you do, roll a D6. If you have a _Discipline Whip_, you may whip yourself once per turn to reroll the result.
+
+<img align="right" width=250px  style="border:3px solid black" src="/images/Class_Priest_SaltyGoo.png">
+
+<details markdown="1">
+<summary>1. <ins>Do not evoke the saint in vain!</ins></summary>
+You are {% include tooltip.html term="tip_status_frightened" %} by the divine, and cannot pray again until you rest.
+</details>
+
+<details markdown="1">
+<summary>2. <ins>Unworthy cause!</ins></summary>
+You are {% include tooltip.html term="tip_status_frightened" %} by your beneficiary.
+</details>
+
+<details markdown="1">
+<summary>3. <ins>The saint stays silent</ins></summary>
+...
+</details>
+
+<details markdown="1">
+<summary>4. <ins>A blessed word</ins></summary>
+You can roll a D6 whenever your beneficiary rolls a D20 and add or subtract the result.
+</details>
+
+<details markdown="1">
+<summary>5. <ins>Beatitude</ins></summary>
+Your beneficiary cannot attack or be attacked.
+</details>
+
+<details markdown="1">
+<summary>6. <ins>Ecstasy</ins></summary>
+Your beneficiary can immediately take a bonus turn OR it is {% include tooltip.html term="tip_status_frightened" %} by you.
+</details>
+
+<details markdown="1">
+<summary>7. <ins>Smite</ins></summary>
+Your beneficiary is teleported to a safe location of your choice OR takes 4D6 points of damage.
+</details>
+
+<details markdown="1">
+<summary>8. <ins>Stigmata</ins></summary>
+Your beneficiary cannot die OR is temporary reduced to 1 HP and is {% include tooltip.html term="tip_status_frightened" %} by you.
+</details>
+
+<details markdown="1">
+<summary>9. <ins>Miracle</ins></summary>
+Your beneficiary can immediately take two bonus turns OR is teleported far away.
+</details>
+
+<details markdown="1">
+<summary>10. <ins>Ascension!</ins></summary>
+You are granted a wish! This character is retired and becomes a saint.
+</details>
 
 ## The Church
 The Church is a powerful sprawling institution with rigid canon laws. Your reputation within it is represented by a _Standing Score_, which starts at 0.  Each time you choose a Sacrament, roll a D4 on the **Story Beats** table, adding your score to the result. At the referee's discretion, certain game events can also affect your standing.
 
 **Story Beats**<br>
-<img align="right" width=250px  style="border:3px solid black" src="/images/Class_Priest_SaltyGoo.png">
 <details markdown="1">
 <summary>-3. <ins>A split diocese!</ins></summary>
 Your unorthodox ideas have disciples in the parish. The town is now split in two rival religious factions: your followers, and the Orthodoxy. Roll when you encounter a NPC to know which side they stand with.
@@ -94,61 +148,8 @@ Members of your flock have discovered the preserved body part of a saint! As lon
 The scheming Archbishop has decided to nominate you in its stead, whether you want it or not. Your Followers. can roll on this table whenever they take a level in any class. You may retire this character and give a level to all your followers.
 </details>
 
-## Prayer
-On your turn, you can evoke the name of a saint to bless or curse one specific beneficiary until your next turn. When you do, roll a D6. If you have a _Discipline Whip_, you may whip yourself once per turn to reroll the result.
-
-<details markdown="1">
-<summary>1. <ins>Do not evoke the saint in vain!</ins></summary>
-You are {% include tooltip.html term="tip_status_frightened" %} by the divine, and cannot pray again until you rest.
-</details>
-
-<details markdown="1">
-<summary>2. <ins>Unworthy cause!</ins></summary>
-You are {% include tooltip.html term="tip_status_frightened" %} by your beneficiary.
-</details>
-
-<details markdown="1">
-<summary>3. <ins>The saint stays silent</ins></summary>
-...
-</details>
-
-<details markdown="1">
-<summary>4. <ins>A blessed word</ins></summary>
-You can roll a D6 whenever your beneficiary rolls a D20 and add or subtract the result.
-</details>
-
-<details markdown="1">
-<summary>5. <ins>Beatitude</ins></summary>
-Your beneficiary cannot attack or be attacked.
-</details>
-
-<details markdown="1">
-<summary>6. <ins>Ecstasy</ins></summary>
-Your beneficiary can immediately take a bonus turn OR it is {% include tooltip.html term="tip_status_frightened" %} by you.
-</details>
-
-<details markdown="1">
-<summary>7. <ins>Smite</ins></summary>
-Your beneficiary is teleported to a safe location of your choice OR takes 4D6 points of damage.
-</details>
-
-<details markdown="1">
-<summary>8. <ins>Stigmata</ins></summary>
-Your beneficiary cannot die OR is temporary reduced to 1 HP and is {% include tooltip.html term="tip_status_frightened" %} by you.
-</details>
-
-<details markdown="1">
-<summary>9. <ins>Miracle</ins></summary>
-Your beneficiary can immediately take two bonus turns OR is teleported far away.
-</details>
-
-<details markdown="1">
-<summary>10. <ins>Ascension!</ins></summary>
-You are granted a wish! This character is retired and becomes a saint.
-</details>
-
 ## Sacraments
-When you choose a _Sacrament_, you become imparted by divine grace. Each one is different and represents one facet of your faith. Depending on how orthodox your choice, your _Standing_ within the institution will rise or fall.
+When you choose a _Sacrament_, you become imparted by divine grace. Each one is different and represents one facet of your faith. Depending on how orthodox your choice is, your _Standing_ within the institution will rise or fall.
 
 ### Orthodox Sacraments (+1 Standing)
 
@@ -163,4 +164,5 @@ _A sinner who wants to avoid being shunned better atone before others take the m
 </details>
 
 ### Heretical Sacraments (-1 Standing)
+
 

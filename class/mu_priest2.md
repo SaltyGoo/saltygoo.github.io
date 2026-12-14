@@ -31,7 +31,7 @@ The *Holy Book*, and one of the following additional {% include tooltip.html ter
 **D:** +1 Sacrament<br>
 
 ## Prayer
-On your turn, you can evoke the name of a saint to bless or curse one specific target **until your next turn**. When you do, roll a D6. If you have a _Discipline Whip_, you may whip yourself once per turn to reroll the result.
+On your turn, you can evoke the name of a saint to bless or curse one specific target **until your next turn**. When you do, roll a D6. 
 
 <details markdown="1">
 <summary>1. <ins>Do not evoke the saint in vain!</ins></summary>
@@ -82,6 +82,8 @@ Your beneficiary can immediately take two bonus turns OR is teleported far away.
 <summary>10. <ins>Ascension!</ins></summary>
 You are granted a wish! This character is retired and becomes a saint.
 </details>
+
+If you have a _Discipline Whip_, you may whip yourself once per turn to reroll the result.
 
 ## The Church
 The Church is a powerful sprawling institution with rigid canon laws. Your reputation within it is represented by a _Standing Score_, which starts at 0.  Each time you choose a Sacrament, roll a D4 on the **Story Beats** table, adding your score to the result. At the referee's discretion, certain game events can also affect your standing.

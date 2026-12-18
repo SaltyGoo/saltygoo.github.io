@@ -4,18 +4,20 @@ title: Priest of the Orthodoxy
 permalink: /class/magic-user/priest
 ---
 
-_You have been ordained a priest of the Imperial Orthodoxy. Although united in their worship of the Authority, bishops and cardinals bicker over political and theological issues, and local parishes celebrate thousands of different dubious saints, martyrs and traditions._
+_You have been ordained a priest of the Imperial Orthodoxy. Although united in their worship of the Authority, bishops and cardinals bicker over political and theological issues, and local parishes celebrate thousands of different contradicting saints, martyrs and traditions._
 
-##### Last updated October 2026. Art by me.
+##### Last updated December 2026. Art by me.
 
 <ins>Starting Equipment</ins><br>
 A *Holy Book* (use as mace), *Monk Habits* (required to use your abilities), as well as your choice of two of the following:
-- _Barrel of Wine_ (cumbersome, refilled when {% include tooltip.html term="tip_carousing" %})
+- _Barrel of Wine_
 - _Bestiary_ on evil spirits and how to banish them
-- _Crossbow_ and six {% include tooltip.html term="tip_silverweapon" %} _Bolts_ (refilled when Carousing)
+- _Crossbow_ and six {% include tooltip.html term="tip_silverweapon" %} _Bolts_
 - *[Discipline Whip](https://en.wikipedia.org/wiki/Discipline_(instrument_of_penance))* (1D4 nonlethal damage)
 - _[Random](https://coinsandscrolls.blogspot.com/2017/06/osr-table-of-camp-followers.html)_ {% include tooltip.html term="tip_follower" %}, devout
-- _[Thurible](https://en.wikipedia.org/wiki/Thurible)_ (burn to {% include tooltip.html term="tip_resting" %} undisturbed, refilled when Carousing)
+- _[Thurible](https://en.wikipedia.org/wiki/Thurible)_ (burn to {% include tooltip.html term="tip_resting" %} undisturbed once)
+
+You can restock your starting equipment when {% include tooltip.html term="tip_carousing" %}.
 
 <ins>Starting Skills</ins><br>
 The *Holy Book*, and one of the following additional {% include tooltip.html term="tip_skill" %}\: *Court Intrigue*, *Dead Languages*, *Inquisition*, *Luxury*, or *Preaching*.<br><br>

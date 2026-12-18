@@ -15,7 +15,7 @@ A *Holy Book* (use as mace), *Monk Habits* (required to use your abilities), as 
 - _Crossbow_ and six {% include tooltip.html term="tip_silverweapon" %} _Bolts_
 - *[Discipline Whip](https://en.wikipedia.org/wiki/Discipline_(instrument_of_penance))* (1D4 nonlethal damage)
 - _[Random](https://coinsandscrolls.blogspot.com/2017/06/osr-table-of-camp-followers.html)_ {% include tooltip.html term="tip_follower" %}, devout
-- _[Thurible](https://en.wikipedia.org/wiki/Thurible)_ filled with one dose of _Holy Incense_ (burn to {% include tooltip.html term="tip_resting" %} undisturbed once)
+- _[Thurible](https://en.wikipedia.org/wiki/Thurible)_ with _Holy Incense_ (burn to {% include tooltip.html term="tip_resting" %} undisturbed once)
 
 You can restock your starting equipment when {% include tooltip.html term="tip_carousing" %}.
 

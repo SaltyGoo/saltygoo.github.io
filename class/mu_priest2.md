@@ -109,9 +109,11 @@ Each time you chose a sacrament, your standing within **The Church** will rise o
 ---
 
 ## The Church
-The Church is a powerful sprawling institution with rigid canon laws. Your reputation within it is represented by a _Standing Score_, which starts at 0.  Each time you choose a Sacrament, roll a D4 on the **Story Beats** table, adding your score to the result. At the referee's discretion, certain game events can also affect your standing.
+The Church is a powerful sprawling institution with rigid canon laws. Your reputation within it is represented by a _Standing Score_, which starts at 0.  Each orthodox sacrament you choose increase the score by 1, while each heretical sacrament reduce it by as much. At the referee's discretion, certain game events can also affect your standing.
 
-**Story Beats**<br>
+Each time you choose a Sacrament when leveling up, roll a D4 on the **Priest Story Beats** table, adding your score to the result. 
+
+**Priest Story Beats**<br>
 <details markdown="1">
 <summary>-3. <ins>A split diocese!</ins></summary>
 Your unorthodox ideas have disciples in the parish. The town is now split in two rival religious factions: your followers, and the Orthodoxy. Roll when you encounter a NPC to know which side they stand with.
@@ -134,7 +136,7 @@ The Archbishop is testing your loyalty by demanding you deal with local heretics
 
 <details markdown="1">
 <summary>1. <ins>A touched soul.</ins></summary>
-One of the town's citizens has become smitten by your words, [roll](https://coinsandscrolls.blogspot.com/2017/06/osr-table-of-camp-followers.html) for a new {% include tooltip.html term="tip_follower" %}.
+One of the town's citizens is enthralled by your words, [roll](https://coinsandscrolls.blogspot.com/2017/06/osr-table-of-camp-followers.html) for a new {% include tooltip.html term="tip_follower" %}.
 </details>
 
 <details markdown="1">
@@ -159,7 +161,7 @@ Choose two of the above.
 
 <details markdown="1">
 <summary>6. <ins>Growing responsibilities.</ins></summary>
-You have been granted a church in town, and a vote at the city council. It's 100 square feet and you decide the layout.
+You have been granted a small chapel in town, and a vote at the city council. It's 100 square feet and you decide the layout.
 </details>
 
 <details markdown="1">
@@ -169,5 +171,5 @@ Members of your flock have discovered the preserved body part of a saint! As lon
 
 <details markdown="1">
 <summary>8. <ins>A cardinal is dead!</ins></summary>
-The scheming Archbishop has decided to nominate you in its stead, whether you want it or not. Your Followers. can roll on this table whenever they take a level in any class. You may retire this character and give a level to all your followers.
+The scheming Archbishop has decided to nominate you in its stead, whether you want it or not. You may retire this character and make all your followers level up. From now on, your Followers also roll on this table whenever they level up, even if they are not priests.
 </details>

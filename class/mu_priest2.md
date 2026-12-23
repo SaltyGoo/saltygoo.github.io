@@ -28,7 +28,7 @@ The *Holy Book*, and one of the following additional {% include tooltip.html ter
 
 ## Class Progression
 
-**A:** Prayer, The Church, +1 Sacrament<br>
+**A:** Prayer, Sacrament, The Church<br>
 **B:** +1 Sacrament<br>
 **C:** +1 Sacrament<br>
 **D:** +1 Sacrament<br>
@@ -87,6 +87,26 @@ You are granted a _wish_ of your choice! This character is retired and becomes a
 </details>
 
 If you have a _Discipline Whip_, you may whip yourself once per turn to reroll the result.
+
+## Sacraments
+When you choose a _Sacrament_, you become imparted by divine grace. Each one is different and represents one facet of your faith. Depending on how orthodox your choice is, your _Standing_ within the institution will rise or fall.
+
+### Orthodox Sacraments (+1 Standing)
+
+<details markdown="1">
+<summary><b>Penance Through Confession</b></summary>
+
+_A sinner who wants to avoid being shunned better atone before others take the matter in their hands. That is why confession is one of the core sacraments of the Orthodoxy._
+
+- You always know if someone tells you a lie.
+- When you pray for a person whose secret shame you know, you have +1 on your roll. When {% include tooltip.html term="tip_carousing" %}, you learn a shameful secret about a local person of your choice. 
+- During a rest, you can transfer one of your allies’ {% include tooltip.html term="tip_trauma" %} to your {% include tooltip.html term="tip_psyche" %}. It counts as a secret for the sake of your abilities.
+</details>
+
+### Heretical Sacraments (-1 Standing)
+
+
+---
 
 ## The Church
 The Church is a powerful sprawling institution with rigid canon laws. Your reputation within it is represented by a _Standing Score_, which starts at 0.  Each time you choose a Sacrament, roll a D4 on the **Story Beats** table, adding your score to the result. At the referee's discretion, certain game events can also affect your standing.
@@ -151,22 +171,3 @@ Members of your flock have discovered the preserved body part of a saint! As lon
 <summary>8. <ins>A cardinal is dead!</ins></summary>
 The scheming Archbishop has decided to nominate you in its stead, whether you want it or not. Your Followers. can roll on this table whenever they take a level in any class. You may retire this character and give a level to all your followers.
 </details>
-
-## Sacraments
-When you choose a _Sacrament_, you become imparted by divine grace. Each one is different and represents one facet of your faith. Depending on how orthodox your choice is, your _Standing_ within the institution will rise or fall.
-
-### Orthodox Sacraments (+1 Standing)
-
-<details markdown="1">
-<summary><b>Penance Through Confession</b></summary>
-
-_A sinner who wants to avoid being shunned better atone before others take the matter in their hands. That is why confession is one of the core sacraments of the Orthodoxy._
-
-- You always know if someone tells you a lie.
-- When you pray for a person whose secret shame you know, you have +1 on your roll. When {% include tooltip.html term="tip_carousing" %}, you learn a shameful secret about a local person of your choice. 
-- During a rest, you can transfer one of your allies’ {% include tooltip.html term="tip_trauma" %} to your {% include tooltip.html term="tip_psyche" %}. It counts as a secret for the sake of your abilities.
-</details>
-
-### Heretical Sacraments (-1 Standing)
-
-

@@ -94,12 +94,22 @@ Choose one _Sacrament_, become imparted by divine grace and gain unique powers. 
 #### _Orthodox Sacraments_
 
 <details markdown="1">
-<summary><b>Penance Through Confession</b></summary>
+<summary><b>Gain Penance Through Confession</b></summary>
 
-_A sinner who wants to avoid being shunned better atone before the Inquisition takes the matter in its hands. That is why confession is one of the core sacraments of the Orthodoxy._
+_You have been vested with the knowledge of the many paths to salvation. Through you, wayward souls can be guided back into the light, and the weight of guilt can be alleviated._
 
 - You always know if someone tells you a lie.
 - When you pray for a person whose secret shame you know, you have +1 on your roll. When {% include tooltip.html term="tip_carousing" %}, you learn a shameful secret about a local person of your choice. 
+</details>
+
+
+<details markdown="1">
+<summary><b>Reject Carnal Temptations By Marrying God</b></summary>
+
+_Your flesh is for the Authority alone, as proven by your vow of chastity. You believe that your purity will elevate your faith._
+
+- Your blood is like holy water against creatures, spells, ailments, curses or supernatural abilities you have never personally experienced.
+- When you pray for yourself, you have +1 on your roll and heal 1 HP.
 </details>
 
 #### _Heretical Sacraments_

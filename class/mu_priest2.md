@@ -17,7 +17,7 @@ A *Holy Book* (use as mace), *Monk Habits* (required to use your abilities), as 
 - _[Random](https://coinsandscrolls.blogspot.com/2017/06/osr-table-of-camp-followers.html)_ {% include tooltip.html term="tip_follower" %}, devout
 - _[Thurible](https://en.wikipedia.org/wiki/Thurible)_ with _Holy Incense_ (burn to {% include tooltip.html term="tip_resting" %} undisturbed once)
 
-You can restock your starting equipment when {% include tooltip.html term="tip_carousing" %}.
+The Church will restock your starting equipment when you go {% include tooltip.html term="tip_carousing" %}.
 
 <ins>Starting Skills</ins><br>
 The *Holy Book*, and one of the following additional {% include tooltip.html term="tip_skill" %}\: *Court Intrigue*, *Dead Languages*, *Inquisition*, *Luxury*, or *Preaching*.<br><br>
@@ -73,12 +73,12 @@ Your target is teleported to a safe location of your choice in the area OR takes
 
 <details markdown="1">
 <summary>8. <ins>Stigmata</ins></summary>
-Your target cannot die _OR_ is temporary reduced to 1 HP and is {% include tooltip.html term="tip_status_frightened" %} by you.
+Your target cannot die _OR_ is temporary reduced to 1 HP and {% include tooltip.html term="tip_status_frightened" %} by you.
 </details>
 
 <details markdown="1">
 <summary>9. <ins>Miracle</ins></summary>
-Your target can immediately take two bonus turns OR is teleported far away to a non-deadly location of your choice.
+Your target can immediately take two bonus turns _OR_ is teleported far away to a non-deadly location of your choice.
 </details>
 
 <details markdown="1">
@@ -89,9 +89,9 @@ You are granted a _wish_ of your choice! This character is retired and becomes a
 If you have a _Discipline Whip_, you may whip yourself once per turn to reroll the result.
 
 ## Sacraments
-When you choose a _Sacrament_, you become imparted by divine grace. Each one is different and represents one facet of your faith. Depending on how orthodox your choice is, your _Standing_ within the institution will rise or fall.
+When you choose a _Sacrament_, you become imparted by divine grace and gain unique powers. Each one is different and represents one facet of your faith, while some are more orthodox than others...
 
-### Orthodox Sacraments (+1 Standing)
+#### Orthodox Sacraments
 
 <details markdown="1">
 <summary><b>Penance Through Confession</b></summary>
@@ -103,8 +103,9 @@ _A sinner who wants to avoid being shunned better atone before others take the m
 - During a rest, you can transfer one of your allies’ {% include tooltip.html term="tip_trauma" %} to your {% include tooltip.html term="tip_psyche" %}. It counts as a secret for the sake of your abilities.
 </details>
 
-### Heretical Sacraments (-1 Standing)
+#### Heretical Sacraments
 
+Each time you chose a sacrament, your _Standing_ within **The Church** will rise or fall depending on how orthodox your choice is.
 
 ---
 

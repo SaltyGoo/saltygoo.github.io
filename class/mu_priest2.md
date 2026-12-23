@@ -89,23 +89,22 @@ You are granted a _wish_ of your choice! This character is retired and becomes a
 If you have a _Discipline Whip_, you may whip yourself once per turn to reroll the result.
 
 ## Sacraments
-When you choose a _Sacrament_, you become imparted by divine grace and gain unique powers. Each one is different and represents one facet of your faith, while some are more orthodox than others...
+When you choose a _Sacrament_, you become imparted by divine grace and gain unique powers. Each one is different and represents one facet of your faith, but some beliefs are more orthodox than others...
 
 #### _Orthodox Sacraments_
 
 <details markdown="1">
 <summary><b>Penance Through Confession</b></summary>
 
-_A sinner who wants to avoid being shunned better atone before others take the matter in their hands. That is why confession is one of the core sacraments of the Orthodoxy._
+_A sinner who wants to avoid being shunned better atone before the Inquisition takes the matter in its hands. That is why confession is one of the core sacraments of the Orthodoxy._
 
 - You always know if someone tells you a lie.
 - When you pray for a person whose secret shame you know, you have +1 on your roll. When {% include tooltip.html term="tip_carousing" %}, you learn a shameful secret about a local person of your choice. 
-- During a rest, you can transfer one of your allies’ {% include tooltip.html term="tip_trauma" %} to your {% include tooltip.html term="tip_psyche" %}. It counts as a secret for the sake of your abilities.
 </details>
 
 #### _Heretical Sacraments_
 
-Each time you chose a sacrament, your _Standing_ within **The Church** will rise or fall depending on how orthodox your choice is.
+Each time you chose a sacrament, your standing within **The Church** will rise or fall depending on how orthodox your choice is...
 
 ---
 

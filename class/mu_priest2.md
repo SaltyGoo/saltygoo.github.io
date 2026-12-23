@@ -169,5 +169,5 @@ Members of your flock have discovered the preserved body part of a saint! As lon
 
 <details markdown="1">
 <summary>8. <ins>A cardinal is dead!</ins></summary>
-The scheming Archbishop has decided to nominate you in its stead, whether you want it or not. You may retire this character and make all your followers level up. From now on, your Followers also roll on this table whenever they level up, even if they are not priests.
+The scheming Archbishop has decided to nominate you in its stead, whether you want it or not. You may retire this character and make all your followers level up. From now on, these characters also roll on this table whenever they level up, even if they are not priests.
 </details>

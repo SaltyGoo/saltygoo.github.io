@@ -4,7 +4,7 @@ title: Priest of the Orthodoxy
 permalink: /class/magic-user/priest
 ---
 
-_You have been ordained a priest of the Imperial Orthodoxy. Although united in their worship of the Authority, bishops and cardinals bicker over what is actually orthodox, and local parishes celebrate thousands of different contradicting saints, martyrs and traditions._
+_You have been ordained a priest of the Imperial Orthodoxy. Although united in their worship of the Authority, bishops and cardinals bicker over what is actually orthodox, while local parishes celebrate thousands of different contradicting saints, martyrs and traditions._
 
 ##### Last updated December 2026. Art by me.
 
@@ -58,32 +58,32 @@ You can roll a D6 whenever your target rolls a D20 and add or subtract the resul
 
 <details markdown="1">
 <summary>5. <ins>Beatitude</ins></summary>
-Your beneficiary cannot attack or be attacked.
+Your target cannot attack or be attacked.
 </details>
 
 <details markdown="1">
 <summary>6. <ins>Ecstasy</ins></summary>
-Your beneficiary can immediately take a bonus turn OR it is {% include tooltip.html term="tip_status_frightened" %} by you.
+Your target can immediately take a bonus turn _OR_ it is {% include tooltip.html term="tip_status_frightened" %} by you.
 </details>
 
 <details markdown="1">
 <summary>7. <ins>Smite</ins></summary>
-Your beneficiary is teleported to a safe location of your choice OR takes 4D6 points of damage.
+Your target is teleported to a safe location of your choice in the area OR takes 4D6 points of damage.
 </details>
 
 <details markdown="1">
 <summary>8. <ins>Stigmata</ins></summary>
-Your beneficiary cannot die OR is temporary reduced to 1 HP and is {% include tooltip.html term="tip_status_frightened" %} by you.
+Your target cannot die _OR_ is temporary reduced to 1 HP and is {% include tooltip.html term="tip_status_frightened" %} by you.
 </details>
 
 <details markdown="1">
 <summary>9. <ins>Miracle</ins></summary>
-Your beneficiary can immediately take two bonus turns OR is teleported far away.
+Your target can immediately take two bonus turns OR is teleported far away to a non-deadly location of your choice.
 </details>
 
 <details markdown="1">
 <summary>10. <ins>Ascension!</ins></summary>
-You are granted a wish! This character is retired and becomes a saint.
+You are granted a _wish_ of your choice! This character is retired and becomes a saint.
 </details>
 
 If you have a _Discipline Whip_, you may whip yourself once per turn to reroll the result.

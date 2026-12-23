@@ -4,7 +4,7 @@ title: Priest of the Orthodoxy
 permalink: /class/magic-user/priest
 ---
 
-_You have been ordained a priest of the Imperial Orthodoxy. Although united in their worship of the Authority, bishops and cardinals bicker over political and theological issues, and local parishes celebrate thousands of different contradicting saints, martyrs and traditions._
+_You have been ordained a priest of the Imperial Orthodoxy. Although united in their worship of the Authority, bishops and cardinals bicker over what is actually orthodox, and local parishes celebrate thousands of different contradicting saints, martyrs and traditions._
 
 ##### Last updated December 2026. Art by me.
 
@@ -13,7 +13,7 @@ A *Holy Book* (use as mace), *Monk Habits* (required to use your abilities), as 
 - _Barrel of Wine_
 - _Bestiary_ on evil spirits and how to banish them
 - _Crossbow_ and six {% include tooltip.html term="tip_silverweapon" %} _Bolts_
-- *[Discipline Whip](https://en.wikipedia.org/wiki/Discipline_(instrument_of_penance))* (1D4 nonlethal damage)
+- *[Discipline Whip](https://en.wikipedia.org/wiki/Discipline_(instrument_of_penance))* (1D3 nonlethal damage)
 - _[Random](https://coinsandscrolls.blogspot.com/2017/06/osr-table-of-camp-followers.html)_ {% include tooltip.html term="tip_follower" %}, devout
 - _[Thurible](https://en.wikipedia.org/wiki/Thurible)_ with _Holy Incense_ (burn to {% include tooltip.html term="tip_resting" %} undisturbed once)
 

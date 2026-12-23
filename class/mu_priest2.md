@@ -108,7 +108,7 @@ _You have been vested with the knowledge of the many paths to salvation. Through
 
 _Your flesh is for the Authority alone, as proven by your vow of chastity. You believe that your purity will elevate your faith._
 
-- Your blood is like holy water against creatures, spells, ailments, curses or supernatural abilities you have never personally experienced.
+- Your blood is like _[Holy Water](https://saltygoo.github.io/2024/01/01/holy-water/)_ against creatures, spells, ailments, curses or supernatural abilities you have never personally experienced.
 - When you pray for yourself, you have +1 on your roll and heal 1 HP.
 </details>
 

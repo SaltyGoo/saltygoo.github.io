@@ -91,7 +91,7 @@ If you have a _Discipline Whip_, you may whip yourself once per turn to reroll t
 ## Sacraments
 When you choose a _Sacrament_, you become imparted by divine grace and gain unique powers. Each one is different and represents one facet of your faith, while some are more orthodox than others...
 
-#### Orthodox Sacraments
+#### _Orthodox Sacraments_
 
 <details markdown="1">
 <summary><b>Penance Through Confession</b></summary>
@@ -103,7 +103,7 @@ _A sinner who wants to avoid being shunned better atone before others take the m
 - During a rest, you can transfer one of your allies’ {% include tooltip.html term="tip_trauma" %} to your {% include tooltip.html term="tip_psyche" %}. It counts as a secret for the sake of your abilities.
 </details>
 
-#### Heretical Sacraments
+#### _Heretical Sacraments_
 
 Each time you chose a sacrament, your _Standing_ within **The Church** will rise or fall depending on how orthodox your choice is.
 

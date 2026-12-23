@@ -109,7 +109,7 @@ Each time you chose a sacrament, your standing within **The Church** will rise o
 ## The Church
 The Church is a powerful sprawling institution with rigid canon laws. Your reputation within it is represented by a _Standing Score_, which starts at 0.  Each orthodox sacrament you choose increase the score by 1, while each heretical sacrament reduce it by as much. At the referee's discretion, certain game events can also affect your standing.
 
-Each time you choose a Sacrament when leveling up, roll a D4 on the **Priest Story Beats** table, adding your score to the result. 
+Each time you choose a new Sacrament, roll a D4 on the **Priest Story Beats** table, adding your score to the result. 
 
 **Priest Story Beats**<br>
 <details markdown="1">

@@ -29,9 +29,9 @@ The *Holy Book*, and one of the following additional {% include tooltip.html ter
 ## Class Progression
 
 **A:** Prayer, Sacrament, The Church<br>
-**B:** +1 Sacrament<br>
-**C:** +1 Sacrament<br>
-**D:** +1 Sacrament<br>
+**B:** +1 Sacrament & Priest Story Beat<br>
+**C:** +1 Sacrament & Priest Story Beat<br>
+**D:** +1 Sacrament & Priest Story Beat<br>
 
 ## Prayer
 On your turn, you can evoke the name of a saint to bless or curse one specific target **until your next turn**. When you do, roll a D6. 
@@ -105,8 +105,6 @@ _A sinner who wants to avoid being shunned better atone before the Inquisition t
 #### _Heretical Sacraments_
 
 Each time you chose a sacrament, your standing within **The Church** will rise or fall depending on how orthodox your choice is...
-
----
 
 ## The Church
 The Church is a powerful sprawling institution with rigid canon laws. Your reputation within it is represented by a _Standing Score_, which starts at 0.  Each orthodox sacrament you choose increase the score by 1, while each heretical sacrament reduce it by as much. At the referee's discretion, certain game events can also affect your standing.

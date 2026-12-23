@@ -89,7 +89,7 @@ You are granted a _wish_ of your choice! This character is retired and becomes a
 If you have a _Discipline Whip_, you may whip yourself once per turn to reroll the result.
 
 ## Sacraments
-When you choose a _Sacrament_, you become imparted by divine grace and gain unique powers. Each one is different and represents one facet of your faith, but some beliefs are more orthodox than others...
+Choose one _Sacrament_, become imparted by divine grace and gain unique powers. Each one is different and represents one facet of your faith. However, some beliefs are more orthodox than others...
 
 #### _Orthodox Sacraments_
 

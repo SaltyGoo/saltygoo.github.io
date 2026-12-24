@@ -94,6 +94,13 @@ Choose one _Sacrament_, become imparted by divine grace and gain unique powers. 
 #### _Orthodox Sacraments_
 
 <details markdown="1">
+<summary><b>Burn Books in an Auto-Da-Fé</b></summary>
+
+- Idiots believe you.
+- You can denounce and burn a book as you pray to get +1 on your roll. If you do so, your _Holy Book_ inflicts holy fire damage for 10 minutes when used as a weapon. 
+</details>
+
+<details markdown="1">
 <summary><b>Gain Penance Through Confession</b></summary>
 
 - You always know if someone tells you a lie.

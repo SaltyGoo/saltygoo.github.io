@@ -124,6 +124,14 @@ Choose one _Sacrament_, become imparted by divine grace and gain unique powers. 
 
 #### _Heretical Sacraments_
 
+<details markdown="1">
+<summary><b>Feed The Parish’s Gold Into A Bottomless Pit</b></summary>
+
+- You can discard a metallic object on the ground as you pray to get +1 on your roll. If you do so, it is swallowed by the earth and you lose it forever. However, whoever answers your prayer is fickle: a worthless object will give you -1 to your roll, while a precious one will give +2.
+- You can cast the spell [Subterranean Gullet](/2020/11/13/subterranean-gullet/) in the same way. The [dice] value of the spell is equal to your prayer bonus.
+
+</details>
+
 Each time you chose a sacrament, your standing within **The Church** will rise or fall depending on how orthodox your choice is...
 
 ## The Church

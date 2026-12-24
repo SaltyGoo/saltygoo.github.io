@@ -109,7 +109,7 @@ Choose one _Sacrament_, become imparted by divine grace and gain unique powers. 
 </details>
 
 <details markdown="1">
-<summary><b>Seal your Body with a Vow of Chastity</b></summary>
+<summary><b>Seal Your Body With a Vow of Chastity</b></summary>
 
 - Your blood is like _[Holy Water](https://saltygoo.github.io/2024/01/01/holy-water/)_ against creatures, spells, ailments, curses or supernatural abilities you have never personally been a victim of.
 - When you pray for a creature you have never eaten or touched, you have +1 on your roll.

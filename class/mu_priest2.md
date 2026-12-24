@@ -105,7 +105,7 @@ Choose one _Sacrament_, become imparted by divine grace and gain unique powers. 
 <summary><b>Kiss the Feet of the Infant and Elder</b></summary>
 
 - When you fail a roll to stabilize a {% include tooltip.html term="tip_dying" %} character or follower, you can choose to succeed instead. If you do, you start dying.
-- You gain an extra follower when Carousing. For each two followers that spend their turn praying with you, add an additional +1 to your roll.
+- You gain an extra {% include tooltip.html term="tip_follower" %}, and again when {% include tooltip.html term="tip_carousing" %}. For each two followers that spend their turn praying with you, add an additional +1 to your roll.
 </details>
 
 <details markdown="1">

@@ -12,7 +12,7 @@ tip_carousing:
 
 tip_dying:
   title: "Dying"
-  text: "When your character reaches 0 HP, it falls Prone and starts Dying. In 3 turns it will be dead. See bse rules."
+  text: "When you reach 0 HP, you falls prone and starts dying. Unless you stabilize, you will be dead in 3 turns. See base rules."
 
 tip_follower:
   title: "Follower"

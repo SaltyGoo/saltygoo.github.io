@@ -96,7 +96,7 @@ Choose one _Sacrament_, become imparted by divine grace and gain unique powers. 
 <details markdown="1">
 <summary><b>Gain Penance Through Confession</b></summary>
 
-_You have been vested with the knowledge of the many paths to salvation. Through you, wayward souls can be guided back into the light, and the weight of guilt can be alleviated._
+_You have been vested with the knowledge of the many paths to salvation._
 
 - You always know if someone tells you a lie.
 - When you pray for a person whose secret shame you know, you have +1 on your roll. When {% include tooltip.html term="tip_carousing" %}, you learn a shameful secret about a local person of your choice. 
@@ -104,12 +104,21 @@ _You have been vested with the knowledge of the many paths to salvation. Through
 
 
 <details markdown="1">
+<summary><b>Kiss the feet of the Infant and Elder</b></summary>
+
+_You._
+
+- When you fail a roll to stabilize a {% include tooltip.html term="tip_dying" %} character or follower, you can choose to succeed instead. If you do, you start dying.
+- You gain an extra follower when Carousing. For each two followers that spend their turn praying with you, add an additional +1 to your roll.
+</details>
+
+<details markdown="1">
 <summary><b>Reject Carnal Temptations By Marrying God</b></summary>
 
-_Your flesh is for the Authority alone, as proven by your vow of chastity. You believe that your purity will elevate your faith._
+_Your flesh is for the Authority alone, as proven by your vow of chastity._
 
 - Your blood is like _[Holy Water](https://saltygoo.github.io/2024/01/01/holy-water/)_ against creatures, spells, ailments, curses or supernatural abilities you have never personally been a victim of.
-- When you pray for yourself, you have +1 on your roll and heal 1 HP.
+- When you pray for a creature you have never eaten or touched, you have +1 on your roll.
 </details>
 
 #### _Heretical Sacraments_

@@ -146,8 +146,16 @@ If the Church sees your mutations, you will be hunted.
 <summary><b>Ritually Murder Sinners During A Long Moonless Night</b></summary>
 
 - While you are  {% include tooltip.html term="tip_status_blinded" %} or in complete darkness, you can attack twice and without penalty. This does not mean you can see in the dark.
-- When you pray for a dark dwelling creature or a nocturnal worker, you have +1 on your roll if it is an enemy, and -1 if it is an ally.
+- When you pray for a darkness-dwelling creature or a nocturnal worker, you have +1 on your roll if it is an enemy, and -1 if it is an ally.
 
+</details>
+
+<details markdown="1">
+<summary><b>Translate The Holy Book In The Common Tongue</b></summary>
+
+- When you publicly undermine the Orthodoxy or destroy a religious item as you pray, you gain +1 on your roll. If the target has a faith you can make them fly into rage that gives them disadvantage to hit and advantage to damage, and forces them to attack you in whatever way they can for as many rounds as your prayer bonus.
+
+#### From J.N. Sinombre’s [Abnegator](https://madgods.bearblog.dev/glog-class-abnegator/)!
 
 </details>
 

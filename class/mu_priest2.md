@@ -112,7 +112,7 @@ Choose one _Sacrament_, become imparted by divine grace and gain unique powers. 
 <summary><b>Kiss the Feet of the Infant and Elder</b></summary>
 
 - When you fail a roll to stabilize a {% include tooltip.html term="tip_dying" %} character or follower, you can choose to succeed instead. If you do, you start dying.
-- You gain an extra {% include tooltip.html term="tip_follower" %}, and again when {% include tooltip.html term="tip_carousing" %}. For each two followers that spend their turn praying with you, add an additional +1 to your roll.
+- You gain an extra {% include tooltip.html term="tip_follower" %}, and again when {% include tooltip.html term="tip_carousing" %}. If at least two nearby followers spend their turn praying with you, add an additional +1 to your roll.
 </details>
 
 <details markdown="1">
@@ -155,9 +155,11 @@ If the Church sees your mutations, you will be hunted.
 
 - When you publicly undermine the Orthodoxy or destroy a religious item as you pray, you gain +1 on your roll. If the target has a faith you can make them fly into rage that gives them disadvantage to hit and advantage to damage, and forces them to attack you in whatever way they can for as many rounds as your prayer bonus.
 
-#### From J.N. Sinombre’s [Abnegator](https://madgods.bearblog.dev/glog-class-abnegator/)!
+##### From J.N. Sinombre’s [Abnegator](https://madgods.bearblog.dev/glog-class-abnegator/)!
 
 </details>
+
+##### I will keep adding new sacraments as I develop the Orthodoxy in my games. For example, here's a [blog post](/2025/08/04/God-Darkness/) on the Orthodoxy and darkness.
 
 Each time you chose a sacrament, your standing within **The Church** will rise or fall depending on how orthodox your choice is...
 

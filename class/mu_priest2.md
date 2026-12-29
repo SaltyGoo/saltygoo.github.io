@@ -91,7 +91,7 @@ If you have a _Discipline Whip_, you may whip yourself once per turn to reroll t
 ## Sacraments
 Choose one _Sacrament_, become imparted by divine grace and gain unique powers. Each one is different and represents one facet of your faith. However, some beliefs are more orthodox than others...
 
-#### _Orthodox Sacraments_
+<ins>Orthodox Sacraments</ins><br>
 
 <details markdown="1">
 <summary><b>Burn Books in an Auto-Da-Fé</b></summary>
@@ -122,7 +122,7 @@ Choose one _Sacrament_, become imparted by divine grace and gain unique powers. 
 - When you pray for a creature you have never eaten or touched, you have +1 on your roll.
 </details>
 
-#### _Heretical Sacraments_
+<ins>Heretical Sacraments</ins><br>
 
 <details markdown="1">
 <summary><b>Contact The Whispering Voices Beyond The Sun</b></summary>

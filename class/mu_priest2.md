@@ -125,6 +125,16 @@ Choose one _Sacrament_, become imparted by divine grace and gain unique powers. 
 #### _Heretical Sacraments_
 
 <details markdown="1">
+<summary><b>Contact The Whispering Voices Beyond The Sun</b></summary>
+
+- You gain a [random](https://coinsandscrolls.blogspot.com/2018/01/osr-1d500-biological-mutations.html) {% include tooltip.html term="tip_mutation" %}. You can cast the spell [Genoplasm](/2020/11/13/genoplasm/) with 1 SD as many times per day as you have mutations.
+- You can give yourself a random mutation as you pray to gain +1 to the roll.
+
+If the Church sees your mutations, you will be hunted.
+
+</details>
+
+<details markdown="1">
 <summary><b>Feed The Parish’s Gold Into A Bottomless Pit</b></summary>
 
 - You can discard a metallic object on the ground as you pray to get +1 on your roll. If you do so, it is swallowed by the earth and you lose it forever. However, whoever answers your prayer is fickle: a worthless object will give you -1 to your roll, while a precious one will give +2.

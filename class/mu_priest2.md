@@ -135,7 +135,7 @@ Choose one _Sacrament_, become imparted by divine grace and gain unique powers. 
 <details markdown="1">
 <summary><b>Ritually Murder Sinners During A Long Moonless Night</b></summary>
 
-- While you are  {% include tooltip.html term="tip_blinded" %} or in complete darkness, you can attack twice and without penalty. This does not mean you can see in the dark.
+- While you are  {% include tooltip.html term="tip_status_blinded" %} or in complete darkness, you can attack twice and without penalty. This does not mean you can see in the dark.
 - When you pray for a dark dwelling creature or a nocturnal worker, you have +1 on your roll if it is an enemy, and -1 if it is an ally.
 
 

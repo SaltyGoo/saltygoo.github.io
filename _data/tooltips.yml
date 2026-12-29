@@ -22,6 +22,10 @@ tip_psyche:
   title: "Psyche"
   text: "A mental inventory with as many slots as twice your Willpower. You become Dazed if full."
 
+tip_mutation:
+  title: "Mutation"
+  text: "A mutation permanently takes an inventory slot. It can only be removed by magic."
+  
 tip_resting:
   title: "Rest"
   text: "Resting takes 6 hours and requires shelter, heat and 1 ration for the team."

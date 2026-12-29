@@ -159,7 +159,7 @@ If the Church sees your mutations, you will be hunted.
 
 </details>
 
-##### I will keep adding new sacraments as I develop the Orthodoxy in my games. For example, here's a [blog post](/2025/08/04/God-Darkness/) on the Orthodoxy and darkness.
+##### _I will keep adding new sacraments as I develop the Orthodoxy in my games. For example, here's a [blog post](/2025/08/04/God-Darkness/) on the Orthodoxy and darkness._
 
 Each time you chose a sacrament, your standing within **The Church** will rise or fall depending on how orthodox your choice is...
 

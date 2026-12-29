@@ -40,6 +40,10 @@ tip_watches:
 
 # Statuses
 
+tip_status_blinded:
+  title: "Blinded"
+  text: "All your DEX rolls (including attacking and dodging) are hard."
+
 tip_status_exhausted:
   title: "Exhausted"
   text: "You can act OR move on your turn."
